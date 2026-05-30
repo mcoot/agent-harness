@@ -4,13 +4,16 @@ import (
 	"context"
 	"log"
 
-	"github.com/mcoot/agent-harness/internal/agent/service"
+	"github.com/mcoot/agent-harness/internal/harness/service"
 )
 
 func main() {
-	agent := service.NewAgent()
+	app, err := service.CreateHarnessApp()
+	if err != nil {
+		log.Fatal(err)
+	}
 
-	err := agent.Run(context.Background())
+	err = app.Agent.Run(context.Background())
 	if err != nil {
 		log.Fatal(err)
 	}

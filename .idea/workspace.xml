@@ -5,10 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="403c6075-d735-4763-a445-1d34b87f14f6" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.golangci.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Taskfile.yml" beforeDir="false" afterPath="$PROJECT_DIR$/Taskfile.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/go.mod" beforeDir="false" afterPath="$PROJECT_DIR$/go.mod" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/go.sum" beforeDir="false" afterPath="$PROJECT_DIR$/go.sum" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/internal/harness/models/agent.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/internal/harness/service/agent.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/internal/harness/service/factory.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.golangci.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.golangci.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmd/harness-cli/main.go" beforeDir="false" afterPath="$PROJECT_DIR$/cmd/harness-cli/main.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/internal/agent/service/agent.go" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,7 +25,7 @@
     </option>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="9" />
+    <option name="cachedIndexableFilesCount" value="18" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -40,100 +43,101 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.8145886198558643" />
-      <entry key="MS500" value="4.7780755390315" />
-      <entry key="S2" value="13.544825375939686" />
-      <entry key="S5" value="23.501398811145027" />
-      <entry key="S10" value="30.60360224505797" />
-      <entry key="S30" value="37.58656893147351" />
-      <entry key="S60" value="40.81882679599967" />
-      <entry key="M2" value="49.63290699993071" />
-      <entry key="M5" value="74.75177299457116" />
-      <entry key="M10" value="98.96435076589013" />
-      <entry key="M15" value="117.74308970602463" />
-      <entry key="M30" value="165.55269474814773" />
-      <entry key="H1" value="222.05831526388698" />
-      <entry key="H2" value="268.01311424865594" />
-      <entry key="H4" value="297.66666901211306" />
-      <entry key="D1" value="326.67005475302676" />
-      <entry key="W1" value="332.08425420156755" />
+      <entry key="MS100" value="1.0014003469218904" />
+      <entry key="MS500" value="1.2686872932138753" />
+      <entry key="S2" value="1.7199660106953716" />
+      <entry key="S5" value="1.8818181266037872" />
+      <entry key="S10" value="2.0616051235009314" />
+      <entry key="S30" value="4.037466477683525" />
+      <entry key="S60" value="9.707209438045023" />
+      <entry key="M2" value="22.858294026037033" />
+      <entry key="M5" value="53.27306683166125" />
+      <entry key="M10" value="78.26094813139103" />
+      <entry key="M15" value="90.27818735523456" />
+      <entry key="M30" value="104.95612861889367" />
+      <entry key="H1" value="113.50970352902658" />
+      <entry key="H2" value="119.45441192634615" />
+      <entry key="H4" value="145.50632587082347" />
+      <entry key="D1" value="412.6383125232439" />
+      <entry key="W1" value="564.8168424066351" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.5887505612724768E-113" />
-      <entry key="S5" value="7.71536609562962E-46" />
-      <entry key="S10" value="3.2488158682189523E-23" />
-      <entry key="S30" value="5.9377771202609474E-8" />
-      <entry key="S60" value="4.5553057692185447E-4" />
-      <entry key="M2" value="0.04321405830384689" />
-      <entry key="M5" value="0.7184197393384563" />
-      <entry key="M10" value="2.01858843907558" />
-      <entry key="M15" value="3.2393755947694043" />
-      <entry key="M30" value="6.565873047467295" />
-      <entry key="H1" value="10.665949720415986" />
-      <entry key="H2" value="14.081218942052029" />
-      <entry key="H4" value="16.31419196482925" />
-      <entry key="D1" value="18.516983934157423" />
-      <entry key="W1" value="18.93007465783292" />
+      <entry key="MS500" value="2.841268576263995E-76" />
+      <entry key="S2" value="1.298786694236947E-19" />
+      <entry key="S5" value="2.9134344073852904E-8" />
+      <entry key="S10" value="2.1143607642866373E-4" />
+      <entry key="S30" value="0.12969150407288194" />
+      <entry key="S60" value="0.8543724904411659" />
+      <entry key="M2" value="2.853853927541279" />
+      <entry key="M5" value="8.372302952604786" />
+      <entry key="M10" value="13.419257651694016" />
+      <entry key="M15" value="15.93945173076307" />
+      <entry key="M30" value="19.07578264365942" />
+      <entry key="H1" value="20.92709370550624" />
+      <entry key="H2" value="22.022967055092796" />
+      <entry key="H4" value="24.138896604424488" />
+      <entry key="D1" value="42.47499597666003" />
+      <entry key="W1" value="52.814770856132455" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5523321920338846" />
-      <entry key="MS500" value="4.615018020535514" />
-      <entry key="S2" value="13.444698876398087" />
-      <entry key="S5" value="23.44155509310782" />
-      <entry key="S10" value="30.56712504488396" />
-      <entry key="S30" value="37.572311476143675" />
-      <entry key="S60" value="40.811700770129086" />
-      <entry key="M2" value="49.67076280051617" />
-      <entry key="M5" value="75.45882951366994" />
-      <entry key="M10" value="100.96760366867177" />
-      <entry key="M15" value="120.96633920425779" />
-      <entry key="M30" value="172.1030180681208" />
-      <entry key="H1" value="232.71210103673877" />
-      <entry key="H2" value="282.0864613868422" />
-      <entry key="H4" value="313.97634530510356" />
-      <entry key="D1" value="345.18619124405893" />
-      <entry key="W1" value="351.0142052620381" />
+      <entry key="MS100" value="0.0015660820986786652" />
+      <entry key="MS500" value="0.431359728906558" />
+      <entry key="S2" value="1.3543429524258952" />
+      <entry key="S5" value="1.715034822958121" />
+      <entry key="S10" value="1.9708278755078577" />
+      <entry key="S30" value="4.105699525428914" />
+      <entry key="S60" value="10.473942726358406" />
+      <entry key="M2" value="25.604429178047962" />
+      <entry key="M5" value="61.5459125605704" />
+      <entry key="M10" value="91.60694698631347" />
+      <entry key="M15" value="106.1611336229015" />
+      <entry key="M30" value="123.99892776358968" />
+      <entry key="H1" value="134.41891601447577" />
+      <entry key="H2" value="141.46801163672947" />
+      <entry key="H4" value="169.63999882272674" />
+      <entry key="D1" value="455.1116005100567" />
+      <entry key="W1" value="617.6313015859926" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3EQIL3Zcnj4S0fzogq9nykYRf9c" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultGoTemplateProperty": "Go File",
-    "JujutsuToolWindow.CollapsedPaths.d642ab73": "",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.GoLinterPluginOnboardingV2": "true",
-    "RunOnceActivity.GoLinterPluginStorageMigration": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.go.analysis.ui.options.defaults": "true",
-    "RunOnceActivity.go.formatter.settings.were.checked": "true",
-    "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "go.sdk.automatically.set": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/Users/joseph/src/agent-harness",
-    "node.js.detected.package.eslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "editor.preferences.completion.inline",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultGoTemplateProperty&quot;: &quot;Go File&quot;,
+    &quot;JujutsuToolWindow.CollapsedPaths.d642ab73&quot;: &quot;&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.GoLinterPluginOnboardingV2&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.GoLinterPluginStorageMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.analysis.ui.options.defaults&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.formatter.settings.were.checked&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.modules.go.list.on.any.changes.was.set&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;go.sdk.automatically.set&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/joseph/src/agent-harness&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.completion.inline&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/internal/harness/service" />
       <recent name="$PROJECT_DIR$/internal/agent/service" />
     </key>
   </component>
