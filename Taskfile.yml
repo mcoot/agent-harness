@@ -8,3 +8,15 @@ tasks:
       - |
           source .env
           go run ./cmd/harness-cli/main.go
+
+  fmt:
+    cmds:
+      - gofmt -w .
+
+  lint:
+    cmds:
+      - go tool golangci-lint run
+
+  lint:fix:
+    cmds:
+      - go tool golangci-lint run --fix
