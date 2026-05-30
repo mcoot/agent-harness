@@ -1,0 +1,10 @@
+# https://taskfile.dev
+
+version: '3'
+
+tasks:
+  dev:
+    cmds:
+      - |
+          source .env
+          go run ./cmd/harness-cli/main.go

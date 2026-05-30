@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="403c6075-d735-4763-a445-1d34b87f14f6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/agent-harness.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/go.imports.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Taskfile.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cmd/harness-cli/main.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/go.mod" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/go.sum" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/internal/agent/service/agent.go" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="9" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Go File" />
+      </list>
+    </option>
+  </component>
+  <component name="GOROOT" url="file:///opt/homebrew/opt/go/libexec" />
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.017824433060444" />
+      <entry key="MS500" value="1.4468925811783935" />
+      <entry key="S2" value="1.817618644422913" />
+      <entry key="S5" value="1.922652812104673" />
+      <entry key="S10" value="1.969253444390465" />
+      <entry key="S30" value="2.328242650785061" />
+      <entry key="S60" value="3.1625282695381847" />
+      <entry key="M2" value="5.619009305943825" />
+      <entry key="M5" value="12.91778267817106" />
+      <entry key="M10" value="23.377903714616487" />
+      <entry key="M15" value="37.2115526350081" />
+      <entry key="M30" value="79.51465559300742" />
+      <entry key="H1" value="129.75719563787575" />
+      <entry key="H2" value="169.46135872414732" />
+      <entry key="H4" value="194.5620316693851" />
+      <entry key="D1" value="218.76134156338148" />
+      <entry key="W1" value="223.2430415536175" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.2463571756258221E-143" />
+      <entry key="S2" value="1.8789534543286146E-36" />
+      <entry key="S5" value="5.205958001752834E-15" />
+      <entry key="S10" value="8.43911992827843E-8" />
+      <entry key="S30" value="0.008162338077264892" />
+      <entry key="S60" value="0.1688934772622767" />
+      <entry key="M2" value="0.8320946415519683" />
+      <entry key="M5" value="2.3452941767041575" />
+      <entry key="M10" value="3.64718099350939" />
+      <entry key="M15" value="4.80545294308105" />
+      <entry key="M30" value="7.997034926071637" />
+      <entry key="H1" value="11.77112001856979" />
+      <entry key="H2" value="14.792765715227043" />
+      <entry key="H4" value="16.721303598270666" />
+      <entry key="D1" value="18.593208686274423" />
+      <entry key="W1" value="18.94118724413647" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9610694686416281" />
+      <entry key="MS500" value="1.3750946769732402" />
+      <entry key="S2" value="1.7851578092775684" />
+      <entry key="S5" value="1.9079723659937082" />
+      <entry key="S10" value="1.9616005367587" />
+      <entry key="S30" value="2.333187455067663" />
+      <entry key="S60" value="3.3234235716257716" />
+      <entry key="M2" value="6.429632259538967" />
+      <entry key="M5" value="15.232972777283548" />
+      <entry key="M10" value="26.999593817616677" />
+      <entry key="M15" value="41.99436422922842" />
+      <entry key="M30" value="87.4933089067482" />
+      <entry key="H1" value="141.51515183237973" />
+      <entry key="H2" value="184.2459808394905" />
+      <entry key="H4" value="211.27876886330776" />
+      <entry key="D1" value="237.35370950251348" />
+      <entry key="W1" value="242.18410657933808" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3EQIL3Zcnj4S0fzogq9nykYRf9c" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultGoTemplateProperty": "Go File",
+    "JujutsuToolWindow.CollapsedPaths.d642ab73": "",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.GoLinterPluginOnboardingV2": "true",
+    "RunOnceActivity.GoLinterPluginStorageMigration": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.go.analysis.ui.options.defaults": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "go.sdk.automatically.set": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/joseph/src/agent-harness",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.completion.inline",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/internal/agent/service" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="go build github.com/mcoot/agent-harness/cmd/harness-cli" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="agent-harness" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="PACKAGE" />
+      <package value="github.com/mcoot/agent-harness/cmd/harness-cli" />
+      <directory value="$PROJECT_DIR$" />
+      <auto_managed_config_id value="$PROJECT_DIR$/cmd/harness-cli" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-gosdk-72a9cf600ed8-3dd3895e5e08-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-261.24374.154" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-GO-261.24374.154" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="403c6075-d735-4763-a445-1d34b87f14f6" name="Changes" comment="" />
+      <created>1780104306869</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780104306869</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
