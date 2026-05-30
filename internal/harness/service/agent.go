@@ -12,13 +12,16 @@ import (
 
 type Agent struct {
 	model provider.LanguageModel
+	tools []goai.Tool
 }
 
 func NewAgent(
 	model provider.LanguageModel,
+	tools []goai.Tool,
 ) *Agent {
 	return &Agent{
 		model: model,
+		tools: tools,
 	}
 }
 
@@ -41,6 +44,7 @@ func (a *Agent) Run(ctx context.Context) error {
 			ctx,
 			a.model,
 			goai.WithMessages(messages...),
+			goai.WithTools(a.tools...),
 			goai.WithMaxSteps(5),
 		)
 		if err != nil {
@@ -48,9 +52,14 @@ func (a *Agent) Run(ctx context.Context) error {
 		}
 
 		for chunk := range stream.Stream() {
-			fmt.Print(chunk.Text)
+			switch chunk.Type {
+			case provider.ChunkText:
+				fmt.Print(chunk.Text)
+			case provider.ChunkToolCall:
+				fmt.Printf("\n[tool call: %s(%s)]\n", chunk.ToolName, chunk.ToolInput)
+			}
 		}
-		fmt.Println()
+		fmt.Print("\n\n")
 
 		if err := stream.Err(); err != nil {
 			return err

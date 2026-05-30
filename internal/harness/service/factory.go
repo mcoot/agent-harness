@@ -10,8 +10,11 @@ type HarnessApp struct {
 }
 
 func CreateHarnessApp() (*HarnessApp, error) {
+	toolsProvider := NewToolsProvider()
+
 	model := anthropic.Chat(string(models.ModelIDClaudeHaiku45))
-	agent := NewAgent(model)
+
+	agent := NewAgent(model, toolsProvider.GetTools())
 
 	return &HarnessApp{
 		Agent: agent,
